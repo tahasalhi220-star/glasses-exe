@@ -1,0 +1,6 @@
+{
+  "name": "glasses.exe",
+  "description": "Premium luxury eyewear designed for style, comfort, and everyday confidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

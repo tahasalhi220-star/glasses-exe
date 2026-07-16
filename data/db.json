@@ -1,0 +1,42 @@
+{
+  "products": [],
+  "orders": [],
+  "categories": [
+    {
+      "id": "cat_classic",
+      "name": "Classic"
+    },
+    {
+      "id": "cat_luxury",
+      "name": "Luxury"
+    },
+    {
+      "id": "cat_blue_light",
+      "name": "Blue Light"
+    },
+    {
+      "id": "cat_sunglasses",
+      "name": "Sunglasses"
+    },
+    {
+      "id": "cat_new_arrival",
+      "name": "New Arrival"
+    },
+    {
+      "id": "cat_best_seller",
+      "name": "Best Seller"
+    }
+  ],
+  "settings": {
+    "storeName": "glasses.exe",
+    "logo": "glasses.exe",
+    "whatsappNumber1": "0657537383",
+    "whatsappNumber2": "0644434782",
+    "instagramLink": "https://instagram.com/glasses.exe",
+    "tiktokLink": "https://tiktok.com/@glasses.exe",
+    "facebookLink": "https://facebook.com/glasses.exe",
+    "contactEmail": "tahasalhi220@gmail.com",
+    "storeAddress": "",
+    "footerText": "© 2026 glasses.exe. All rights reserved. Premium eyewear engineered for modern vision."
+  }
+}
